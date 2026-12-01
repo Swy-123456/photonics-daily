@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#333"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <!-- 激光器 -->
+  <rect x="20" y="160" width="60" height="40" rx="6" fill="#3498db" stroke="#2c3e50"/>
+  <text x="50" y="185" text-anchor="middle" fill="#fff" font-size="12">激光器</text>
+  <!-- 分束器1 -->
+  <rect x="130" y="155" width="40" height="50" rx="4" fill="#95a5a6" stroke="#2c3e50"/>
+  <text x="150" y="185" text-anchor="middle" fill="#fff" font-size="11">BS1</text>
+  <!-- 信号臂：倾斜镜 -->
+  <line x1="170" y1="165" x2="300" y2="165" stroke="#3498db" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="300" y="145" width="30" height="40" rx="3" fill="#e67e22" stroke="#2c3e50"/>
+  <text x="315" y="170" text-anchor="middle" fill="#fff" font-size="11">倾斜镜</text>
+  <line x1="330" y1="165" x2="450" y2="165" stroke="#3498db" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="390" y="155" text-anchor="middle" fill="#e67e22" font-size="11">信号臂 φ(θ)</text>
+  <!-- 参考臂：相位补偿器 -->
+  <line x1="170" y1="195" x2="300" y2="195" stroke="#3498db" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="300" y="175" width="50" height="40" rx="3" fill="#27ae60" stroke="#2c3e50"/>
+  <text x="325" y="200" text-anchor="middle" fill="#fff" font-size="11">相位补偿器</text>
+  <line x1="350" y1="195" x2="450" y2="195" stroke="#3498db" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="400" y="185" text-anchor="middle" fill="#27ae60" font-size="11">参考臂 φ_c</text>
+  <!-- 分束器2 -->
+  <rect x="450" y="155" width="40" height="50" rx="4" fill="#95a5a6" stroke="#2c3e50"/>
+  <text x="470" y="185" text-anchor="middle" fill="#fff" font-size="11">BS2</text>
+  <!-- 探测器 -->
+  <line x1="490" y1="180" x2="550" y2="180" stroke="#3498db" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="550" y="160" width="50" height="40" rx="6" fill="#8e44ad" stroke="#2c3e50"/>
+  <text x="575" y="185" text-anchor="middle" fill="#fff" font-size="12">探测器</text>
+  <!-- 反馈线 -->
+  <path d="M575,200 L575,280 L325,280 L325,215" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRed)"/>
+  <text x="450" y="295" text-anchor="middle" fill="#c0392b" font-size="12">反馈控制</text>
+  <!-- 图例 -->
+  <rect x="20" y="20" width="12" height="12" fill="#3498db"/>
+  <text x="38" y="31" fill="#333" font-size="12">光路</text>
+  <rect x="100" y="20" width="12" height="12" fill="#c0392b"/>
+  <text x="118" y="31" fill="#333" font-size="12">电学反馈</text>
+  <rect x="200" y="20" width="12" height="12" fill="#e67e22"/>
+  <text x="218" y="31" fill="#333" font-size="12">信号臂</text>
+  <rect x="290" y="20" width="12" height="12" fill="#27ae60"/>
+  <text x="308" y="31" fill="#333" font-size="12">参考臂</text>
+</svg>
