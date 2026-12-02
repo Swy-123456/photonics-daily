@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="620" height="340" fill="#f9f9f9" stroke="#ccc" rx="8"/>
+  <text x="320" y="35" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a1a">硅光芯片制造流程与 Lam-A*STAR 合作聚焦</text>
+  
+  <!-- Step 1 -->
+  <rect x="30" y="70" width="80" height="50" fill="#d0e6ff" stroke="#4a90d9" rx="4"/>
+  <text x="70" y="92" text-anchor="middle" font-size="11" fill="#1a1a1a">SOI 晶圆</text>
+  <text x="70" y="108" text-anchor="middle" font-size="10" fill="#555">准备</text>
+  
+  <!-- Arrow -->
+  <line x1="110" y1="95" x2="140" y2="95" stroke="#333" marker-end="url(#arrow)"/>
+  
+  <!-- Step 2 -->
+  <rect x="145" y="70" width="80" height="50" fill="#d0e6ff" stroke="#4a90d9" rx="4"/>
+  <text x="185" y="92" text-anchor="middle" font-size="11" fill="#1a1a1a">光刻</text>
+  <text x="185" y="108" text-anchor="middle" font-size="10" fill="#555">波导图形</text>
+  
+  <!-- Arrow -->
+  <line x1="225" y1="95" x2="255" y2="95" stroke="#333" marker-end="url(#arrow)"/>
+  
+  <!-- Step 3 -->
+  <rect x="260" y="70" width="80" height="50" fill="#ffe0b3" stroke="#e67e22" rx="4"/>
+  <text x="300" y="92" text-anchor="middle" font-size="11" fill="#1a1a1a">刻蚀</text>
+  <text x="300" y="108" text-anchor="middle" font-size="10" fill="#555">Lam 设备</text>
+  
+  <!-- Arrow -->
+  <line x1="340" y1="95" x2="370" y2="95" stroke="#333" marker-end="url(#arrow)"/>
+  
+  <!-- Step 4 -->
+  <rect x="375" y="70" width="80" height="50" fill="#d0e6ff" stroke="#4a90d9" rx="4"/>
+  <text x="415" y="92" text-anchor="middle" font-size="11" fill="#1a1a1a">离子注入</text>
+  <text x="415" y="108" text-anchor="middle" font-size="10" fill="#555">PN 结</text>
+  
+  <!-- Arrow -->
+  <line x1="455" y1="95" x2="485" y2="95" stroke="#333" marker-end="url(#arrow)"/>
+  
+  <!-- Step 5 -->
+  <rect x="490" y="70" width="80" height="50" fill="#ffe0b3" stroke="#e67e22" rx="4"/>
+  <text x="530" y="92" text-anchor="middle" font-size="11" fill="#1a1a1a">薄膜沉积</text>
+  <text x="530" y="108" text-anchor="middle" font-size="10" fill="#555">Lam 设备</text>
+  
+  <!-- Row 2 -->
+  <line x1="530" y1="120" x2="530" y2="150" stroke="#333" marker-end="url(#arrow)"/>
+  
+  <!-- Step 6 -->
+  <rect x="490" y="155" width="80" height="50" fill="#d4f0d4" stroke="#27ae60" rx="4"/>
+  <text x="530" y="177" text-anchor="middle" font-size="11" fill="#1a1a1a">III-V 键合</text>
+  <text x="530" y="193" text-anchor="middle" font-size="10" fill="#555">A*STAR 工艺</text>
+  
+  <!-- Arrow left -->
+  <line x1="490" y1="180" x2="460" y2="180" stroke="#333" marker-end="url(#arrow)"/>
+  
+  <!-- Step 7 -->
+  <rect x="375" y="155" width="80" height="50" fill="#d4f0d4" stroke="#27ae60" rx="4"/>
+  <text x="415" y="177" text-anchor="middle" font-size="11" fill="#1a1a1a">晶圆级测试</text>
+  <text x="415" y="193" text-anchor="middle" font-size="10" fill="#555">A*STAR 工艺</text>
+  
+  <!-- Arrow left -->
+  <line x1="375" y1="180" x2="345" y2="180" stroke="#333" marker-end="url(#arrow)"/>
+  
+  <!-- Step 8 -->
+  <rect x="260" y="155" width="80" height="50" fill="#d4f0d4" stroke="#27ae60" rx="4"/>
+  <text x="300" y="177" text-anchor="middle" font-size="11" fill="#1a1a1a">封装</text>
+  <text x="300" y="193" text-anchor="middle" font-size="10" fill="#555">光纤耦合</text>
+  
+  <!-- Legend -->
+  <rect x="30" y="250" width="12" height="12" fill="#d0e6ff" stroke="#4a90d9"/>
+  <text x="48" y="261" font-size="10" fill="#333">标准工艺</text>
+  <rect x="130" y="250" width="12" height="12" fill="#ffe0b3" stroke="#e67e22"/>
+  <text x="148" y="261" font-size="10" fill="#333">Lam 设备聚焦</text>
+  <rect x="250" y="250" width="12" height="12" fill="#d4f0d4" stroke="#27ae60"/>
+  <text x="268" y="261" font-size="10" fill="#333">A*STAR 工艺开发</text>
+  
+  <!-- Bottom note -->
+  <text x="320" y="300" text-anchor="middle" font-size="11" fill="#555">合作目标：优化刻蚀均匀性、掺杂精度与键合良率，推动硅光量产</text>
+</svg>
