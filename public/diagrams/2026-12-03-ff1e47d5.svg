@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif">
+  <rect width="640" height="360" fill="#f8fafc"/>
+  <text x="320" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">Wasatch XD 荧光去除流程</text>
+  <!-- 激光与样品 -->
+  <rect x="30" y="60" width="90" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="75" y="84" text-anchor="middle" font-size="12" fill="#1e3a8a">激光器</text>
+  <line x1="120" y1="80" x2="170" y2="80" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <rect x="170" y="55" width="80" height="50" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="210" y="76" text-anchor="middle" font-size="12" fill="#92400e">样品</text>
+  <text x="210" y="92" text-anchor="middle" font-size="10" fill="#92400e">拉曼+荧光</text>
+  <!-- 光谱仪 -->
+  <line x1="250" y1="80" x2="300" y2="80" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowOrange)"/>
+  <rect x="300" y="55" width="90" height="50" rx="6" fill="#e0e7ff" stroke="#6366f1"/>
+  <text x="345" y="76" text-anchor="middle" font-size="12" fill="#3730a3">光谱仪</text>
+  <text x="345" y="92" text-anchor="middle" font-size="10" fill="#3730a3">CCD/CMOS</text>
+  <!-- 原始光谱 -->
+  <rect x="30" y="140" width="180" height="120" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="120" y="158" text-anchor="middle" font-size="11" fill="#475569">原始光谱</text>
+  <path d="M45 230 Q80 160 120 180 Q160 200 195 175" fill="none" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M45 230 Q80 160 120 180 Q160 200 195 175" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M60 220 L65 200 L70 220 M100 210 L105 185 L110 210 M150 200 L155 178 L160 200" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="120" y="250" text-anchor="middle" font-size="9" fill="#64748b">荧光背景 + 拉曼峰 + 噪声</text>
+  <!-- AI 模块 -->
+  <line x1="210" y1="200" x2="260" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrowGray)"/>
+  <rect x="260" y="165" width="120" height="70" rx="8" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="320" y="190" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">AI 后处理</text>
+  <text x="320" y="208" text-anchor="middle" font-size="10" fill="#166534">背景估计 + 去噪</text>
+  <text x="320" y="224" text-anchor="middle" font-size="9" fill="#166534">方差稳定变换</text>
+  <!-- 输出光谱 -->
+  <line x1="380" y1="200" x2="430" y2="200" stroke="#22c55e" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="430" y="140" width="180" height="120" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="520" y="158" text-anchor="middle" font-size="11" fill="#475569">干净拉曼谱</text>
+  <path d="M445 230 L450 230 L455 200 L460 230 L465 230 L480 230 L485 185 L490 230 L505 230 L510 210 L515 230 L530 230 L535 195 L540 230 L555 230 L560 215 L565 230 L580 230 L585 200 L590 230 L595 230" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="520" y="250" text-anchor="middle" font-size="9" fill="#64748b">峰位与强度保留</text>
+  <!-- 图例 -->
+  <rect x="30" y="290" width="12" height="12" fill="#dc2626"/>
+  <text x="48" y="301" font-size="10" fill="#334155">拉曼信号</text>
+  <rect x="130" y="290" width="12" height="12" fill="#94a3b8"/>
+  <text x="148" y="301" font-size="10" fill="#334155">荧光背景</text>
+  <rect x="230" y="290" width="12" height="12" fill="#cbd5e1"/>
+  <text x="248" y="301" font-size="10" fill="#334155">计数噪声</text>
+  <defs>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b82f6"/></marker>
+    <marker id="arrowOrange" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#f59e0b"/></marker>
+    <marker id="arrowGray" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#64748b"/></marker>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#22c55e"/></marker>
+  </defs>
+</svg>

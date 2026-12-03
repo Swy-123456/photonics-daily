@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif">
+  <rect width="640" height="360" fill="#f8fafc"/>
+  <rect x="30" y="60" width="70" height="40" rx="6" fill="#fde68a" stroke="#b45309"/>
+  <text x="65" y="84" text-anchor="middle" font-size="12" fill="#78350f">光源</text>
+  <line x1="100" y1="80" x2="170" y2="80" stroke="#b45309" stroke-width="2"/>
+  <rect x="170" y="45" width="120" height="90" rx="8" fill="#bfdbfe" stroke="#1d4ed8"/>
+  <text x="230" y="80" text-anchor="middle" font-size="12" fill="#1e3a8a">活体组织</text>
+  <text x="230" y="98" text-anchor="middle" font-size="11" fill="#1e3a8a">样品</text>
+  <line x1="230" y1="60" x2="230" y2="120" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="210" y1="60" x2="210" y2="120" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="250" y1="60" x2="250" y2="120" stroke="#dc2626" stroke-width="1.5"/>
+  <path d="M290 80 Q330 80 350 120" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <path d="M290 100 Q340 110 360 140" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <rect x="350" y="110" width="70" height="50" rx="6" fill="#c7d2fe" stroke="#4338ca"/>
+  <text x="385" y="140" text-anchor="middle" font-size="12" fill="#312e81">物镜</text>
+  <line x1="420" y1="135" x2="470" y2="135" stroke="#4338ca" stroke-width="2"/>
+  <rect x="470" y="110" width="40" height="50" rx="5" fill="#fca5a5" stroke="#b91c1c"/>
+  <text x="490" y="140" text-anchor="middle" font-size="11" fill="#7f1d1d">分束</text>
+  <line x1="510" y1="120" x2="560" y2="100" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="510" y1="150" x2="560" y2="170" stroke="#b91c1c" stroke-width="2"/>
+  <rect x="560" y="80" width="60" height="40" rx="5" fill="#bbf7d0" stroke="#15803d"/>
+  <text x="590" y="104" text-anchor="middle" font-size="11" fill="#14532d">探测阵列</text>
+  <rect x="560" y="150" width="60" height="40" rx="5" fill="#bbf7d0" stroke="#15803d"/>
+  <text x="590" y="174" text-anchor="middle" font-size="11" fill="#14532d">相位探测</text>
+  <rect x="470" y="230" width="150" height="50" rx="6" fill="#e9d5ff" stroke="#7e22ce"/>
+  <text x="545" y="252" text-anchor="middle" font-size="12" fill="#581c87">图像重建</text>
+  <text x="545" y="270" text-anchor="middle" font-size="11" fill="#581c87">（去散射+去卷积）</text>
+  <line x1="590" y1="120" x2="590" y2="230" stroke="#7e22ce" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="590" y1="190" x2="590" y2="230" stroke="#7e22ce" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <rect x="30" y="300" width="16" height="10" fill="#1d4ed8"/>
+  <text x="52" y="309" font-size="11" fill="#1e3a8a">弹道光子</text>
+  <rect x="130" y="300" width="16" height="10" fill="#dc2626"/>
+  <text x="152" y="309" font-size="11" fill="#7f1d1d">散射光子</text>
+  <rect x="230" y="300" width="16" height="10" fill="#7e22ce"/>
+  <text x="252" y="309" font-size="11" fill="#581c87">信号链</text>
+</svg>
