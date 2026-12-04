@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="640" height="360" fill="#f9f9f9" stroke="#ccc"/>
+  <!-- 坐标轴 -->
+  <line x1="320" y1="180" x2="620" y2="180" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="320" y1="180" x2="320" y2="20" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="600" y="170" font-size="14" fill="#333">q_x</text>
+  <text x="330" y="30" font-size="14" fill="#333">q_y</text>
+  <!-- 环：n=2 (蓝) -->
+  <circle cx="320" cy="180" r="40" fill="none" stroke="#1f77b4" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="365" y="150" font-size="12" fill="#1f77b4">n=2</text>
+  <!-- 环：n=3 (绿) -->
+  <circle cx="320" cy="180" r="70" fill="none" stroke="#2ca02c" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="395" y="130" font-size="12" fill="#2ca02c">n=3</text>
+  <!-- 环：n=4 (橙) -->
+  <circle cx="320" cy="180" r="100" fill="none" stroke="#ff7f0e" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="425" y="110" font-size="12" fill="#ff7f0e">n=4</text>
+  <!-- 环：n=5 (红) -->
+  <circle cx="320" cy="180" r="130" fill="none" stroke="#d62728" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="455" y="90" font-size="12" fill="#d62728">n=5</text>
+  <!-- 强度分布示意：椭圆率增加方向箭头 -->
+  <path d="M 200 180 Q 260 120 320 180" fill="none" stroke="#9467bd" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="210" y="130" font-size="12" fill="#9467bd">δ 增加</text>
+  <!-- 图例 -->
+  <rect x="20" y="280" width="180" height="70" fill="white" stroke="#ccc" rx="5"/>
+  <text x="30" y="300" font-size="12" fill="#333">图例：</text>
+  <line x1="30" y1="315" x2="50" y2="315" stroke="#1f77b4" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="55" y="319" font-size="11" fill="#333">双光子 (n=2)</text>
+  <line x1="30" y1="330" x2="50" y2="330" stroke="#2ca02c" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="55" y="334" font-size="11" fill="#333">三光子 (n=3)</text>
+  <line x1="30" y1="345" x2="50" y2="345" stroke="#ff7f0e" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="55" y="349" font-size="11" fill="#333">四光子 (n=4)</text>
+  <line x1="120" y1="315" x2="140" y2="315" stroke="#d62728" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="145" y="319" font-size="11" fill="#333">五光子 (n=5)</text>
+  <line x1="120" y1="330" x2="140" y2="330" stroke="#9467bd" stroke-width="2"/>
+  <text x="145" y="334" font-size="11" fill="#333">椭圆率方向</text>
+</svg>
