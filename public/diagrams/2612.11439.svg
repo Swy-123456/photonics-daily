@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="640" height="360" fill="#f9f9f9"/>
+  <!-- 入射光束 -->
+  <line x1="40" y1="40" x2="160" y2="110" stroke="#1f77b4" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="30" y="30" font-size="12" fill="#1f77b4">-50°斜入射</text>
+  <line x1="320" y1="20" x2="320" y2="110" stroke="#2ca02c" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="290" y="15" font-size="12" fill="#2ca02c">正入射</text>
+  <line x1="600" y1="40" x2="480" y2="110" stroke="#d62728" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="530" y="30" font-size="12" fill="#d62728">+50°斜入射</text>
+  <!-- 超构透镜阵列 -->
+  <rect x="120" y="110" width="400" height="30" rx="6" fill="#e6e6e6" stroke="#555" stroke-width="1.5"/>
+  <text x="250" y="130" font-size="12" fill="#333">超构透镜阵列（3.9 μm）</text>
+  <!-- 三个子透镜相位环示意 -->
+  <g stroke="#1f77b4" stroke-width="2" fill="none">
+    <circle cx="170" cy="125" r="12"/>
+    <circle cx="170" cy="125" r="6"/>
+    <line x1="170" y1="113" x2="170" y2="137" stroke-dasharray="2,2"/>
+  </g>
+  <g stroke="#2ca02c" stroke-width="2" fill="none">
+    <circle cx="320" cy="125" r="12"/>
+    <circle cx="320" cy="125" r="6"/>
+  </g>
+  <g stroke="#d62728" stroke-width="2" fill="none">
+    <circle cx="470" cy="125" r="12"/>
+    <circle cx="470" cy="125" r="6"/>
+    <line x1="470" y1="113" x2="470" y2="137" stroke-dasharray="2,2"/>
+  </g>
+  <!-- 聚焦光线 -->
+  <line x1="170" y1="140" x2="200" y2="250" stroke="#1f77b4" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <line x1="320" y1="140" x2="320" y2="250" stroke="#2ca02c" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <line x1="470" y1="140" x2="440" y2="250" stroke="#d62728" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <!-- 焦平面探测器 -->
+  <rect x="140" y="250" width="360" height="20" rx="4" fill="#333"/>
+  <text x="270" y="265" font-size="12" fill="#fff">焦平面探测器</text>
+  <!-- 焦点 -->
+  <circle cx="200" cy="260" r="4" fill="#1f77b4"/>
+  <circle cx="320" cy="260" r="4" fill="#2ca02c"/>
+  <circle cx="440" cy="260" r="4" fill="#d62728"/>
+  <!-- 视场拼接标注 -->
+  <path d="M180,290 Q320,310 460,290" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="245" y="315" font-size="12" fill="#555">子孔径视场拼接 → 100°总视场</text>
+  <!-- 图例 -->
+  <rect x="450" y="180" width="170" height="70" fill="#fff" stroke="#ccc" rx="4"/>
+  <circle cx="465" cy="195" r="5" fill="#1f77b4"/>
+  <text x="475" y="199" font-size="11" fill="#333">-50°子孔径</text>
+  <circle cx="465" cy="215" r="5" fill="#2ca02c"/>
+  <text x="475" y="219" font-size="11" fill="#333">0°子孔径</text>
+  <circle cx="465" cy="235" r="5" fill="#d62728"/>
+  <text x="475" y="239" font-size="11" fill="#333">+50°子孔径</text>
+</svg>

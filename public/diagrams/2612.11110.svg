@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="620" height="340" fill="#f9f9f9" stroke="#ccc" rx="8"/>
+  <text x="320" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">部分相干OAM复用衍射神经网络</text>
+  <!-- input -->
+  <text x="60" y="90" font-size="12" fill="#555">输入涡旋光</text>
+  <g stroke="#e67e22" stroke-width="2" fill="none">
+    <path d="M40,110 Q70,90 100,110 Q130,130 160,110" />
+    <path d="M40,130 Q70,110 100,130 Q130,150 160,130" />
+    <path d="M40,150 Q70,130 100,150 Q130,170 160,150" />
+  </g>
+  <text x="45" y="115" font-size="10" fill="#e67e22">ℓ₁</text>
+  <text x="45" y="135" font-size="10" fill="#e67e22">ℓ₂</text>
+  <text x="45" y="155" font-size="10" fill="#e67e22">ℓ₃</text>
+  <!-- layer 1 -->
+  <rect x="200" y="80" width="40" height="100" fill="#3498db" opacity="0.7" rx="4"/>
+  <text x="220" y="135" text-anchor="middle" font-size="11" fill="#fff">相位层1</text>
+  <!-- propagation arrow -->
+  <line x1="240" y1="130" x2="300" y2="130" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="270" y="120" text-anchor="middle" font-size="10" fill="#333">传播 d</text>
+  <!-- layer 2 -->
+  <rect x="310" y="80" width="40" height="100" fill="#3498db" opacity="0.7" rx="4"/>
+  <text x="330" y="135" text-anchor="middle" font-size="11" fill="#fff">相位层2</text>
+  <!-- propagation -->
+  <line x1="350" y1="130" x2="410" y2="130" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="380" y="120" text-anchor="middle" font-size="10" fill="#333">传播 d</text>
+  <!-- output detector -->
+  <rect x="420" y="70" width="80" height="120" fill="#2ecc71" opacity="0.3" rx="4"/>
+  <text x="460" y="60" text-anchor="middle" font-size="11" fill="#2ecc71">输出探测</text>
+  <g fill="#2ecc71">
+    <circle cx="445" cy="100" r="6"/>
+    <circle cx="475" cy="100" r="6"/>
+    <circle cx="445" cy="130" r="6"/>
+    <circle cx="475" cy="130" r="6"/>
+    <circle cx="445" cy="160" r="6"/>
+    <circle cx="475" cy="160" r="6"/>
+  </g>
+  <text x="460" y="205" text-anchor="middle" font-size="10" fill="#2ecc71">分类结果</text>
+  <!-- legend -->
+  <rect x="520" y="80" width="100" height="100" fill="#fff" stroke="#ccc" rx="4"/>
+  <text x="570" y="95" text-anchor="middle" font-size="10" font-weight="bold">图例</text>
+  <line x1="530" y1="110" x2="550" y2="110" stroke="#e67e22" stroke-width="2"/>
+  <text x="555" y="114" font-size="9" fill="#333">OAM模式</text>
+  <rect x="530" y="120" width="20" height="10" fill="#3498db" opacity="0.7"/>
+  <text x="555" y="129" font-size="9" fill="#333">相位层</text>
+  <line x1="530" y1="140" x2="550" y2="140" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="555" y="144" font-size="9" fill="#333">传播</text>
+  <circle cx="540" cy="160" r="5" fill="#2ecc71"/>
+  <text x="555" y="164" font-size="9" fill="#333">探测器</text>
+  <!-- bottom plot -->
+  <rect x="80" y="230" width="480" height="100" fill="#fff" stroke="#ccc" rx="4"/>
+  <text x="320" y="248" text-anchor="middle" font-size="11" fill="#333">精度 vs 测试光相干长度</text>
+  <!-- axes -->
+  <line x1="120" y1="310" x2="520" y2="310" stroke="#333" stroke-width="1"/>
+  <line x1="120" y1="260" x2="120" y2="310" stroke="#333" stroke-width="1"/>
+  <text x="520" y="325" text-anchor="end" font-size="9" fill="#555">相干长度</text>
+  <text x="115" y="255" text-anchor="end" font-size="9" fill="#555">精度</text>
+  <!-- coherent curve (dashed) -->
+  <path d="M140,265 Q200,270 280,290 Q360,308 480,308" stroke="#e74c3c" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+  <!-- partial coherent curve (solid) -->
+  <path d="M140,265 Q200,266 280,267 Q360,268 480,268" stroke="#27ae60" stroke-width="2" fill="none"/>
+  <!-- labels -->
+  <text x="500" y="265" font-size="9" fill="#27ae60">部分相干训练</text>
+  <text x="500" y="305" font-size="9" fill="#e74c3c">相干训练</text>
+</svg>
