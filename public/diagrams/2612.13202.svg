@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="40" y="140" width="120" height="80" rx="10" fill="#4A90D9" stroke="#2C5F8A" stroke-width="2"/>
+  <text x="100" y="175" text-anchor="middle" fill="white" font-size="14">MLLD</text>
+  <text x="100" y="195" text-anchor="middle" fill="white" font-size="11">锁模激光二极管</text>
+  <rect x="440" y="140" width="120" height="80" rx="10" fill="#E67E22" stroke="#B85C0A" stroke-width="2"/>
+  <text x="500" y="175" text-anchor="middle" fill="white" font-size="14">PD</text>
+  <text x="500" y="195" text-anchor="middle" fill="white" font-size="11">快速光电二极管</text>
+  <line x1="160" y1="180" x2="440" y2="180" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="300" y="170" text-anchor="middle" fill="#333" font-size="12">光输出（频率梳）</text>
+  <rect x="240" y="40" width="160" height="60" rx="8" fill="#27AE60" stroke="#1E8449" stroke-width="2"/>
+  <text x="320" y="65" text-anchor="middle" fill="white" font-size="13">微波源</text>
+  <text x="320" y="85" text-anchor="middle" fill="white" font-size="11">f_inj ≈ f_rep</text>
+  <line x1="320" y1="100" x2="320" y2="140" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="100" y1="140" x2="100" y2="100" stroke="#333" stroke-width="2"/>
+  <line x1="100" y1="100" x2="240" y2="100" stroke="#333" stroke-width="2"/>
+  <text x="170" y="95" text-anchor="middle" fill="#333" font-size="11">电注入</text>
+  <rect x="240" y="260" width="160" height="60" rx="8" fill="#8E44AD" stroke="#6C3483" stroke-width="2"/>
+  <text x="320" y="285" text-anchor="middle" fill="white" font-size="13">延迟线 τ</text>
+  <text x="320" y="305" text-anchor="middle" fill="white" font-size="11">放大器</text>
+  <line x1="500" y1="220" x2="500" y2="290" stroke="#333" stroke-width="2"/>
+  <line x1="500" y1="290" x2="400" y2="290" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="240" y1="290" x2="160" y2="290" stroke="#333" stroke-width="2"/>
+  <line x1="160" y1="290" x2="100" y2="220" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="320" y="250" text-anchor="middle" fill="#333" font-size="11">反馈 f_rep</text>
+  <text x="100" y="330" text-anchor="middle" fill="#333" font-size="11">电调制输入</text>
+  <rect x="520" y="40" width="100" height="30" fill="#27AE60" stroke="#1E8449"/>
+  <text x="570" y="60" text-anchor="middle" fill="white" font-size="10">外部注入</text>
+  <rect x="520" y="80" width="100" height="30" fill="#8E44AD" stroke="#6C3483"/>
+  <text x="570" y="100" text-anchor="middle" fill="white" font-size="10">自注入反馈</text>
+</svg>
