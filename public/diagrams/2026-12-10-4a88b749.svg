@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="360" fill="#fafafa" stroke="#ddd"/>
+  <text x="320" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">可编程硅光芯片：从片上网格到量产应用</text>
+
+  <!-- 左侧芯片区 -->
+  <rect x="30" y="60" width="210" height="230" rx="8" fill="#eef4fb" stroke="#7aa7d9"/>
+  <text x="135" y="82" text-anchor="middle" font-size="13" fill="#1a3d6d">光子芯片（俯视图）</text>
+
+  <!-- MZI 网格示意 -->
+  <g stroke="#2f6db5" stroke-width="2" fill="none">
+    <path d="M55 110 H115"/>
+    <path d="M55 140 H115"/>
+    <path d="M55 170 H115"/>
+    <path d="M55 200 H115"/>
+    <path d="M115 110 L135 125 L115 140"/>
+    <path d="M115 140 L135 155 L115 170"/>
+    <path d="M115 170 L135 185 L115 200"/>
+    <path d="M135 125 H195"/>
+    <path d="M135 155 H195"/>
+    <path d="M135 185 H195"/>
+    <path d="M195 125 L215 140 L195 155"/>
+    <path d="M195 155 L215 170 L195 185"/>
+    <path d="M215 140 H225"/>
+    <path d="M215 170 H225"/>
+  </g>
+  <!-- 热光相位臂 -->
+  <rect x="130" y="118" width="10" height="14" fill="#e8873a" opacity="0.8"/>
+  <rect x="130" y="148" width="10" height="14" fill="#e8873a" opacity="0.8"/>
+  <rect x="130" y="178" width="10" height="14" fill="#e8873a" opacity="0.8"/>
+
+  <!-- 微环 -->
+  <circle cx="80" cy="230" r="14" fill="none" stroke="#3a9e5f" stroke-width="2.5"/>
+  <path d="M55 230 H66" stroke="#2f6db5" stroke-width="2"/>
+  <path d="M94 230 H115" stroke="#2f6db5" stroke-width="2"/>
+  <text x="80" y="258" text-anchor="middle" font-size="10" fill="#3a9e5f">微环</text>
+
+  <!-- 光纤耦合 -->
+  <rect x="40" y="95" width="12" height="8" fill="#9b59b6"/>
+  <rect x="40" y="225" width="12" height="8" fill="#9b59b6"/>
+  <text x="46" y="90" text-anchor="middle" font-size="9" fill="#6c3483">光纤</text>
+
+  <!-- 中间运营区 -->
+  <rect x="270" y="85" width="130" height="180" rx="8" fill="#fdf3e7" stroke="#e8a33a"/>
+  <text x="335" y="108" text-anchor="middle" font-size="13" fill="#8a5200">制造与运营</text>
+  <text x="335" y="135" text-anchor="middle" font-size="11" fill="#8a5200">晶圆流片</text>
+  <text x="335" y="158" text-anchor="middle" font-size="11" fill="#8a5200">晶圆级光学测试</text>
+  <text x="335" y="181" text-anchor="middle" font-size="11" fill="#8a5200">光纤阵列封装</text>
+  <text x="335" y="204" text-anchor="middle" font-size="11" fill="#8a5200">老化与可靠性筛选</text>
+
+  <!-- 箭头 左到中 -->
+  <line x1="240" y1="175" x2="268" y2="175" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- 右侧应用区 -->
+  <rect x="430" y="60" width="180" height="70" rx="8" fill="#eaf7ee" stroke="#3a9e5f"/>
+  <text x="520" y="88" text-anchor="middle" font-size="12" fill="#1e6b3a">数据中心光互连</text>
+  <text x="520" y="108" text-anchor="middle" font-size="11" fill="#1e6b3a">动态波长路由</text>
+
+  <rect x="430" y="145" width="180" height="70" rx="8" fill="#eaf7ee" stroke="#3a9e5f"/>
+  <text x="520" y="173" text-anchor="middle" font-size="12" fill="#1e6b3a">调频连续波激光雷达</text>
+  <text x="520" y="193" text-anchor="middle" font-size="11" fill="#1e6b3a">可编程波束扫描</text>
+
+  <rect x="430" y="230" width="180" height="70" rx="8" fill="#eaf7ee" stroke="#3a9e5f"/>
+  <text x="520" y="258" text-anchor="middle" font-size="12" fill="#1e6b3a">光神经网络计算</text>
+  <text x="520" y="278" text-anchor="middle" font-size="11" fill="#1e6b3a">MZI 网格矩阵乘法</text>
+
+  <!-- 箭头 中到右 -->
+  <line x1="400" y1="175" x2="428" y2="175" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- 图例 -->
+  <rect x="30" y="310" width="580" height="40" rx="6" fill="#fff" stroke="#ddd"/>
+  <rect x="50" y="323" width="18" height="10" fill="#2f6db5"/>
+  <text x="74" y="332" font-size="11" fill="#333">光波导</text>
+  <rect x="150" y="323" width="18" height="10" fill="#e8873a"/>
+  <text x="174" y="332" font-size="11" fill="#333">热光调制器</text>
+  <rect x="270" y="323" width="18" height="10" fill="#3a9e5f"/>
+  <text x="294" y="332" font-size="11" fill="#333">微环谐振器</text>
+  <rect x="390" y="323" width="18" height="10" fill="#9b59b6"/>
+  <text x="414" y="332" font-size="11" fill="#333">光纤耦合</text>
+</svg>
