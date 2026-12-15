@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="360" fill="#f8fafc"/>
+  <text x="20" y="26" font-size="15" font-weight="bold" fill="#0f172a">SPoT 硅光温度计：封装器件与两种读出方式</text>
+
+  <!-- Laser -->
+  <rect x="20" y="50" width="90" height="44" rx="6" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="65" y="70" font-size="11" text-anchor="middle" fill="#1e3a8a">可调谐激光</text>
+  <text x="65" y="84" font-size="10" text-anchor="middle" fill="#1e3a8a">(扫描/锁定)</text>
+
+  <!-- Fiber -->
+  <line x1="110" y1="72" x2="170" y2="72" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="140" y="64" font-size="10" text-anchor="middle" fill="#334155">光纤</text>
+
+  <!-- Chip package -->
+  <rect x="170" y="40" width="170" height="110" rx="8" fill="#ecfdf5" stroke="#059669"/>
+  <text x="255" y="58" font-size="11" text-anchor="middle" fill="#065f46">封装硅光芯片</text>
+  <!-- bus waveguide -->
+  <line x1="185" y1="95" x2="325" y2="95" stroke="#059669" stroke-width="3"/>
+  <!-- ring -->
+  <circle cx="255" cy="75" r="20" fill="none" stroke="#059669" stroke-width="3"/>
+  <text x="255" y="79" font-size="9" text-anchor="middle" fill="#065f46">微环</text>
+  <text x="255" y="132" font-size="10" text-anchor="middle" fill="#065f46">热光效应 → 谐振波长漂移</text>
+
+  <!-- Detector -->
+  <line x1="340" y1="95" x2="390" y2="95" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="390" y="73" width="80" height="44" rx="6" fill="#fef3c7" stroke="#d97706"/>
+  <text x="430" y="93" font-size="11" text-anchor="middle" fill="#92400e">探测器</text>
+  <text x="430" y="107" font-size="10" text-anchor="middle" fill="#92400e">+ 读出电路</text>
+
+  <!-- Spectrum panel -->
+  <rect x="20" y="170" width="290" height="160" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="35" y="190" font-size="11" font-weight="bold" fill="#0f172a">透射谱：谐振谷随温度漂移</text>
+  <!-- axes -->
+  <line x1="45" y1="300" x2="290" y2="300" stroke="#334155" stroke-width="1.5"/>
+  <line x1="45" y1="300" x2="45" y2="205" stroke="#334155" stroke-width="1.5"/>
+  <text x="290" y="315" font-size="10" text-anchor="end" fill="#334155">波长</text>
+  <text x="35" y="205" font-size="10" fill="#334155">透射率</text>
+  <!-- curve T1 -->
+  <path d="M55,215 C90,215 100,285 120,285 C140,285 150,215 185,215" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <!-- curve T2 shifted -->
+  <path d="M85,215 C120,215 130,285 150,285 C170,285 180,215 215,215" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="60" y="228" font-size="10" fill="#2563eb">T₁ 较低</text>
+  <text x="90" y="228" font-size="10" fill="#dc2626">T₂ 较高</text>
+  <text x="150" y="330" font-size="10" text-anchor="middle" fill="#334155">Δλ ∝ ΔT</text>
+
+  <!-- Readout methods panel -->
+  <rect x="330" y="170" width="290" height="160" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="345" y="190" font-size="11" font-weight="bold" fill="#0f172a">两种读出方式</text>
+  <!-- scanning -->
+  <rect x="345" y="205" width="120" height="50" rx="6" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="405" y="225" font-size="10" text-anchor="middle" fill="#1e3a8a">谐振扫描</text>
+  <text x="405" y="240" font-size="9" text-anchor="middle" fill="#1e3a8a">扫频拟合谷中心</text>
+  <!-- locking -->
+  <rect x="480" y="205" width="125" height="50" rx="6" fill="#fef2f2" stroke="#dc2626"/>
+  <text x="542" y="225" font-size="10" text-anchor="middle" fill="#991b1b">边带锁定</text>
+  <text x="542" y="240" font-size="9" text-anchor="middle" fill="#991b1b">谷侧偏置实时跟踪</text>
+  <!-- uncertainty -->
+  <text x="345" y="285" font-size="10" fill="#334155">合成标准不确定度 (k=1)：</text>
+  <text x="345" y="302" font-size="10" fill="#2563eb">扫描 1.67 mK ｜ 锁定 2.61 mK</text>
+  <text x="345" y="318" font-size="9" fill="#64748b">与 SPRT 并测四个月建立 SI 溯源标定</text>
+
+  <!-- Legend -->
+  <rect x="20" y="340" width="12" height="8" fill="#2563eb"/>
+  <text x="38" y="348" font-size="9" fill="#334155">低温谐振</text>
+  <rect x="110" y="340" width="12" height="8" fill="#dc2626"/>
+  <text x="128" y="348" font-size="9" fill="#334155">高温谐振</text>
+</svg>
