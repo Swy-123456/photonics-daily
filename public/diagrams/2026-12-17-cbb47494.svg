@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect x="0" y="0" width="640" height="360" fill="#f7f9fc"/>
+  <text x="320" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2a44">MemStera 光子存储单元概念示意</text>
+  <!-- 输入波导 -->
+  <line x1="40" y1="150" x2="200" y2="150" stroke="#2b6cb0" stroke-width="6" stroke-linecap="round"/>
+  <text x="60" y="135" font-size="12" fill="#2b6cb0">输入波导</text>
+  <!-- 写入光箭头 -->
+  <line x1="40" y1="170" x2="180" y2="170" stroke="#e53e3e" stroke-width="3" marker-end="url(#arrowRed)"/>
+  <text x="50" y="190" font-size="12" fill="#e53e3e">写入光脉冲</text>
+  <!-- 微环 -->
+  <circle cx="260" cy="150" r="55" fill="none" stroke="#2b6cb0" stroke-width="6"/>
+  <text x="260" y="100" text-anchor="middle" font-size="12" fill="#2b6cb0">微环谐振器</text>
+  <!-- PCM 块 -->
+  <rect x="238" y="80" width="44" height="20" rx="4" fill="#ecc94b" stroke="#b7791f" stroke-width="2"/>
+  <text x="260" y="94" text-anchor="middle" font-size="10" fill="#744210">PCM</text>
+  <text x="330" y="92" font-size="11" fill="#744210">晶态 / 非晶态切换</text>
+  <!-- 直通波导 -->
+  <line x1="200" y1="230" x2="470" y2="230" stroke="#2b6cb0" stroke-width="6" stroke-linecap="round"/>
+  <text x="210" y="252" font-size="12" fill="#2b6cb0">直通波导（读出）</text>
+  <!-- 耦合区标记 -->
+  <line x1="230" y1="150" x2="230" y2="230" stroke="#718096" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="150" y="215" font-size="10" fill="#718096">耦合区</text>
+  <!-- 探测器 -->
+  <rect x="470" y="210" width="70" height="40" rx="6" fill="#c6f6d5" stroke="#2f855a" stroke-width="2"/>
+  <text x="505" y="235" text-anchor="middle" font-size="12" fill="#22543d">光电探测器</text>
+  <!-- 读出光箭头 -->
+  <line x1="360" y1="230" x2="465" y2="230" stroke="#3182ce" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <text x="380" y="220" font-size="11" fill="#3182ce">读出光</text>
+  <!-- 谐振波长标注 -->
+  <text x="260" y="300" text-anchor="middle" font-size="12" fill="#4a5568">谐振条件：mλ = n_eff · L</text>
+  <text x="260" y="320" text-anchor="middle" font-size="12" fill="#4a5568">状态切换 → Δn_eff → 谐振波长漂移 Δλ</text>
+  <!-- 图例 -->
+  <rect x="470" y="60" width="150" height="90" rx="6" fill="#ffffff" stroke="#cbd5e0"/>
+  <text x="480" y="80" font-size="11" font-weight="bold" fill="#1f2a44">图例</text>
+  <line x1="480" y1="95" x2="510" y2="95" stroke="#e53e3e" stroke-width="3"/>
+  <text x="518" y="99" font-size="10" fill="#4a5568">写入光</text>
+  <line x1="480" y1="112" x2="510" y2="112" stroke="#3182ce" stroke-width="3"/>
+  <text x="518" y="116" font-size="10" fill="#4a5568">读出光</text>
+  <rect x="480" y="125" width="30" height="12" fill="#ecc94b" stroke="#b7791f"/>
+  <text x="518" y="136" font-size="10" fill="#4a5568">相变材料</text>
+  <defs>
+    <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#e53e3e"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#3182ce"/>
+    </marker>
+  </defs>
+</svg>
