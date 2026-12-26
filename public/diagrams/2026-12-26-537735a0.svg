@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="ln" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ecae6"/>
+      <stop offset="100%" stop-color="#219ebc"/>
+    </linearGradient>
+    <linearGradient id="sio2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdffb6"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+    <linearGradient id="si" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#adb5bd"/>
+      <stop offset="100%" stop-color="#6c757d"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#e63946"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="360" fill="#f8f9fa"/>
+  <text x="320" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#023047">薄膜铌酸锂（TFLN）光子集成平台</text>
+
+  <!-- Left: wafer stack -->
+  <text x="95" y="55" text-anchor="middle" font-size="12" fill="#023047">晶圆键合结构</text>
+  <rect x="30" y="70" width="130" height="22" fill="url(#ln)" stroke="#023047"/>
+  <text x="95" y="85" text-anchor="middle" font-size="10" fill="#fff">LiNbO₃ 薄膜 (~500 nm)</text>
+  <rect x="30" y="92" width="130" height="28" fill="url(#sio2)" stroke="#023047"/>
+  <text x="95" y="110" text-anchor="middle" font-size="10" fill="#023047">SiO₂ 埋氧层</text>
+  <rect x="30" y="120" width="130" height="30" fill="url(#si)" stroke="#023047"/>
+  <text x="95" y="139" text-anchor="middle" font-size="10" fill="#fff">Si 衬底</text>
+  <path d="M95 160 L95 180" stroke="#e63946" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="95" y="195" text-anchor="middle" font-size="10" fill="#e63946">高折射率差 → 强光场限制</text>
+
+  <!-- Middle: MZI -->
+  <text x="300" y="55" text-anchor="middle" font-size="12" fill="#023047">MZI 电光调制器</text>
+  <rect x="230" y="75" width="140" height="80" fill="none" stroke="#adb5bd" stroke-dasharray="4"/>
+  <!-- input -->
+  <line x1="230" y1="115" x2="260" y2="115" stroke="#219ebc" stroke-width="3"/>
+  <text x="232" y="108" font-size="9" fill="#023047">光输入</text>
+  <!-- splitter -->
+  <path d="M260 115 L280 90 L280 140 Z" fill="#8ecae6" stroke="#023047"/>
+  <!-- arms -->
+  <line x1="280" y1="90" x2="350" y2="90" stroke="#219ebc" stroke-width="3"/>
+  <line x1="280" y1="140" x2="350" y2="140" stroke="#219ebc" stroke-width="3"/>
+  <!-- electrodes -->
+  <rect x="295" y="82" width="40" height="4" fill="#ffb703" stroke="#023047"/>
+  <rect x="295" y="132" width="40" height="4" fill="#ffb703" stroke="#023047"/>
+  <text x="315" y="78" text-anchor="middle" font-size="8" fill="#e63946">RF 电极</text>
+  <!-- combiner -->
+  <path d="M350 90 L370 115 L350 140 Z" fill="#8ecae6" stroke="#023047"/>
+  <line x1="370" y1="115" x2="400" y2="115" stroke="#219ebc" stroke-width="3"/>
+  <text x="386" y="108" font-size="9" fill="#023047">光输出</text>
+  <text x="300" y="170" text-anchor="middle" font-size="9" fill="#023047">Δn ∝ r₃₃·E → 相位调制 → 强度调制</text>
+
+  <!-- Right: microring -->
+  <text x="540" y="55" text-anchor="middle" font-size="12" fill="#023047">微环谐振器 / 非线性</text>
+  <line x1="470" y1="115" x2="600" y2="115" stroke="#219ebc" stroke-width="3"/>
+  <circle cx="535" cy="115" r="30" fill="none" stroke="#219ebc" stroke-width="3"/>
+  <path d="M515 103 A30 30 0 0 1 555 103" fill="none" stroke="#e63946" stroke-width="2" marker-end="url(#arrow)"/> 
+  <text x="535" y="160" text-anchor="middle" font-size="9" fill="#023047">mλ = 2πn_eff R</text>
+  <text x="535" y="175" text-anchor="middle" font-size="9" fill="#e63946">谐振增强 → 强非线性</text>
+
+  <!-- Legend -->
+  <rect x="30" y="210" width="580" height="130" fill="#ffffff" stroke="#dee2e6"/>
+  <text x="45" y="230" font-size="11" font-weight="bold" fill="#023047">图例</text>
+  <line x1="45" y1="250" x2="80" y2="250" stroke="#219ebc" stroke-width="3"/>
+  <text x="90" y="254" font-size="10" fill="#023047">光波导 / 光路</text>
+  <rect x="45" y="265" width="35" height="8" fill="#ffb703" stroke="#023047"/>
+  <text x="90" y="273" font-size="10" fill="#023047">金属电极（RF）</text>
+  <line x1="45" y1="290" x2="80" y2="290" stroke="#e63946" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="90" y="294" font-size="10" fill="#023047">光传播方向 / 谐振增强</text>
+  <text x="45" y="320" font-size="10" fill="#495057">物理过程：Pockels 效应（电光调制）与 χ⁽²⁾ 非线性（SHG/SPDC）</text>
+</svg>
