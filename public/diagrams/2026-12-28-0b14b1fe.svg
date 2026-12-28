@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="360" fill="#f7f9fc"/>
+  <text x="320" y="24" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#222">感算一体光子图像传感器概念示意</text>
+
+  <!-- 入射光 -->
+  <g stroke="#f2a900" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="80" y1="45" x2="80" y2="75"/>
+    <line x1="160" y1="45" x2="160" y2="75"/>
+    <line x1="240" y1="45" x2="240" y2="75"/>
+    <line x1="320" y1="45" x2="320" y2="75"/>
+    <line x1="400" y1="45" x2="400" y2="75"/>
+    <line x1="480" y1="45" x2="480" y2="75"/>
+  </g>
+  <text x="560" y="55" font-size="12" font-family="sans-serif" fill="#f2a900">入射光</text>
+
+  <!-- 微透镜阵列 -->
+  <g fill="#cfe8ff" stroke="#3b82f6" stroke-width="1.5">
+    <ellipse cx="80" cy="90" rx="28" ry="10"/>
+    <ellipse cx="160" cy="90" rx="28" ry="10"/>
+    <ellipse cx="240" cy="90" rx="28" ry="10"/>
+    <ellipse cx="320" cy="90" rx="28" ry="10"/>
+    <ellipse cx="400" cy="90" rx="28" ry="10"/>
+    <ellipse cx="480" cy="90" rx="28" ry="10"/>
+  </g>
+  <text x="560" y="94" font-size="12" font-family="sans-serif" fill="#3b82f6">微透镜阵列</text>
+
+  <!-- 波导耦合 -->
+  <rect x="40" y="110" width="480" height="16" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="560" y="122" font-size="12" font-family="sans-serif" fill="#0284c7">波导耦合</text>
+
+  <!-- 光子处理网络 -->
+  <rect x="40" y="140" width="480" height="70" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="280" y="160" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#065f46">可编程光子处理网络（MZI / 微环阵列）</text>
+  <!-- MZI 简图 -->
+  <g stroke="#059669" stroke-width="1.5" fill="none">
+    <path d="M80,175 L120,175 L140,190 L120,205 L80,205"/>
+    <path d="M140,190 L180,190"/>
+    <circle cx="160" cy="190" r="10"/>
+    <path d="M180,190 L220,190"/>
+    <path d="M220,175 L260,175"/>
+  </g>
+  <text x="330" y="195" font-size="11" font-family="sans-serif" fill="#065f46">光学加权与卷积</text>
+
+  <!-- 探测器阵列 -->
+  <g fill="#fde68a" stroke="#d97706" stroke-width="1.5">
+    <rect x="60" y="225" width="40" height="30" rx="4"/>
+    <rect x="120" y="225" width="40" height="30" rx="4"/>
+    <rect x="180" y="225" width="40" height="30" rx="4"/>
+    <rect x="240" y="225" width="40" height="30" rx="4"/>
+    <rect x="300" y="225" width="40" height="30" rx="4"/>
+    <rect x="360" y="225" width="40" height="30" rx="4"/>
+    <rect x="420" y="225" width="40" height="30" rx="4"/>
+  </g>
+  <text x="520" y="244" font-size="12" font-family="sans-serif" fill="#d97706">光电探测器阵列</text>
+
+  <!-- 读出电路 -->
+  <rect x="60" y="275" width="400" height="30" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="260" y="295" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#5b21b6">列级 ADC / 读出电路</text>
+  <line x1="260" y1="305" x2="260" y2="330" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="270" y="332" font-size="12" font-family="sans-serif" fill="#5b21b6">数字输出</text>
+
+  <!-- 图例 -->
+  <g font-size="11" font-family="sans-serif">
+    <rect x="500" y="140" width="14" height="14" fill="#cfe8ff" stroke="#3b82f6"/>
+    <text x="520" y="152" fill="#333">光学元件</text>
+    <rect x="500" y="165" width="14" height="14" fill="#ecfdf5" stroke="#059669"/>
+    <text x="520" y="177" fill="#333">光子处理</text>
+    <rect x="500" y="190" width="14" height="14" fill="#fde68a" stroke="#d97706"/>
+    <text x="520" y="202" fill="#333">探测</text>
+    <rect x="500" y="215" width="14" height="14" fill="#ede9fe" stroke="#7c3aed"/>
+    <text x="520" y="227" fill="#333">电读出</text>
+  </g>
+</svg>
