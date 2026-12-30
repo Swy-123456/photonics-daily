@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif" font-size="12">
+<rect width="640" height="360" fill="#f8fafc"/>
+<text x="320" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">电子自旋与光子偏振的统一内禀描述</text>
+<!-- Electron panel -->
+<rect x="20" y="40" width="280" height="130" rx="8" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="160" y="60" text-anchor="middle" font-weight="bold" fill="#0369a1">电子：静止系自旋 → 实验室系</text>
+<circle cx="90" cy="100" r="28" fill="none" stroke="#0284c7" stroke-dasharray="4 3"/>
+<text x="90" y="105" text-anchor="middle" fill="#0369a1">静止系</text>
+<line x1="90" y1="100" x2="115" y2="78" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+<text x="120" y="76" fill="#dc2626">自旋</text>
+<line x1="130" y1="100" x2="200" y2="100" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowBlue)"/>
+<text x="165" y="92" fill="#0369a1">boost</text>
+<circle cx="235" cy="100" r="28" fill="none" stroke="#0284c7" stroke-dasharray="4 3"/>
+<text x="235" y="105" text-anchor="middle" fill="#0369a1">实验室系</text>
+<line x1="235" y1="100" x2="260" y2="80" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+<text x="265" y="78" fill="#dc2626">自旋′</text>
+<text x="160" y="155" text-anchor="middle" fill="#475569">维格纳旋转：自旋与动量纠缠</text>
+<!-- Photon panel -->
+<rect x="340" y="40" width="280" height="130" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="480" y="60" text-anchor="middle" font-weight="bold" fill="#b45309">光子：Stratton矢量固定横向基</text>
+<line x1="380" y1="120" x2="520" y2="120" stroke="#d97706" stroke-width="2" marker-end="url(#arrowOrange)"/>
+<text x="525" y="124" fill="#b45309">k</text>
+<line x1="450" y1="120" x2="450" y2="80" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+<text x="458" y="82" fill="#15803d">s（Stratton）</text>
+<line x1="450" y1="120" x2="410" y2="95" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrowPurple)"/>
+<text x="395" y="92" fill="#6d28d9">e₁</text>
+<line x1="450" y1="120" x2="490" y2="95" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrowPurple)"/>
+<text x="495" y="92" fill="#6d28d9">e₂</text>
+<text x="480" y="155" text-anchor="middle" fill="#475569">E∥ = s·E，B∥ = s·B 构成二维参考子空间</text>
+<!-- Bottom shared -->
+<rect x="90" y="190" width="460" height="70" rx="8" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="320" y="212" text-anchor="middle" font-weight="bold" fill="#5b21b6">共同结构：二维投影分量共享同一正则空间波函数包络</text>
+<text x="320" y="234" text-anchor="middle" fill="#5b21b6">φᵢ(x) = f(x) · cᵢ  （i = 1,2；cᵢ 为内禀态系数）</text>
+<text x="320" y="252" text-anchor="middle" fill="#5b21b6">归一化相干矩阵 ρᵢⱼ(x) 在每一点识别内禀态</text>
+<!-- Bottom hypersurface -->
+<rect x="160" y="280" width="320" height="55" rx="8" fill="#dcfce7" stroke="#16a34a"/>
+<text x="320" y="300" text-anchor="middle" font-weight="bold" fill="#15803d">等时超曲面 t = const 上的积分</text>
+<text x="320" y="322" text-anchor="middle" fill="#15803d">∫ρ(x)d³x 秩为 1 ⇔ 内禀态为纯态</text>
+<!-- Legend -->
+<rect x="20" y="330" width="12" height="12" fill="#dc2626"/><text x="36" y="341" fill="#334155">自旋/内禀态</text>
+<rect x="120" y="330" width="12" height="12" fill="#0284c7"/><text x="136" y="341" fill="#334155">电子映射</text>
+<rect x="210" y="330" width="12" height="12" fill="#d97706"/><text x="226" y="341" fill="#334155">光子动量</text>
+<rect x="300" y="330" width="12" height="12" fill="#16a34a"/><text x="316" y="341" fill="#334155">Stratton矢量</text>
+<rect x="410" y="330" width="12" height="12" fill="#7c3aed"/><text x="426" y="341" fill="#334155">横向基/相干矩阵</text>
+<defs>
+<marker id="arrowRed" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#dc2626"/></marker>
+<marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#0284c7"/></marker>
+<marker id="arrowOrange" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d97706"/></marker>
+<marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#16a34a"/></marker>
+<marker id="arrowPurple" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7c3aed"/></marker>
+</defs>
+</svg>
