@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif" font-size="13">
+  <rect x="0" y="0" width="640" height="360" fill="#f8fbff"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#2b6cb0"/>
+    </marker>
+  </defs>
+  <text x="20" y="24" font-size="15" font-weight="bold" fill="#1a365d">平均光力测量量子反冲原理</text>
+  <line x1="20" y1="34" x2="620" y2="34" stroke="#cbd5e0"/>
+  <!-- incident beam -->
+  <line x1="30" y1="110" x2="150" y2="110" stroke="#2b6cb0" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="40" y="98" fill="#2b6cb0">相干光束 Φ</text>
+  <!-- scatterers -->
+  <rect x="165" y="70" width="90" height="80" rx="8" fill="#ebf8ff" stroke="#3182ce"/>
+  <text x="180" y="98" fill="#1a365d">散射体 A</text>
+  <text x="180" y="118" fill="#2d3748">F 相同</text>
+  <text x="180" y="136" fill="#c53030">Tr D 小</text>
+  <rect x="165" y="170" width="90" height="80" rx="8" fill="#fff5f5" stroke="#e53e3e"/>
+  <text x="180" y="198" fill="#1a365d">散射体 B</text>
+  <text x="180" y="218" fill="#2d3748">F 相同</text>
+  <text x="180" y="236" fill="#c53030">Tr D 大（≈14×）</text>
+  <!-- masks -->
+  <line x1="270" y1="110" x2="360" y2="110" stroke="#2b6cb0" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="270" y1="210" x2="360" y2="210" stroke="#2b6cb0" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="365" y="80" width="120" height="150" rx="8" fill="#f0fff4" stroke="#38a169"/>
+  <text x="375" y="102" fill="#22543d">三对互补掩模</text>
+  <text x="375" y="124" fill="#2d3748">M1 / M1'</text>
+  <text x="375" y="146" fill="#2d3748">M2 / M2'</text>
+  <text x="375" y="168" fill="#2d3748">M3 / M3'</text>
+  <text x="375" y="196" fill="#22543d">→ 三组平均力</text>
+  <!-- detector -->
+  <line x1="490" y1="155" x2="540" y2="155" stroke="#2b6cb0" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="545" y="130" width="70" height="50" rx="8" fill="#faf5ff" stroke="#805ad5"/>
+  <text x="555" y="160" fill="#44337a">探测器</text>
+  <!-- formula box -->
+  <rect x="30" y="285" width="580" height="55" rx="8" fill="#fffff0" stroke="#d69e2e"/>
+  <text x="45" y="308" fill="#744210">F = Φ⟨p_sc⟩（一阶矩，平均力）</text>
+  <text x="45" y="328" fill="#744210">Tr D = Σ D_ii（二阶矩，量子反冲扩散迹）→ 由三组平均力线性反演</text>
+  <!-- legend -->
+  <rect x="500" y="45" width="12" height="12" fill="#3182ce"/><text x="518" y="56" fill="#2d3748">光路</text>
+  <rect x="560" y="45" width="12" height="12" fill="#38a169"/><text x="578" y="56" fill="#2d3748">掩模</text>
+</svg>
